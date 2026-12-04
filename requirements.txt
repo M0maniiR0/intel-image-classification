@@ -1,0 +1,14 @@
+# Intel Image Classification Dependencies
+# Tested locally with Python 3.14.7 on Windows (CUDA 13.2):
+#   torch==2.15.0+cu132, torchvision==0.29.2+cu132, numpy==2.5.5,
+#   pillow==13.0.0, matplotlib==3.11.2, scikit-learn==1.9.1
+#
+# For NVIDIA CUDA acceleration, install PyTorch following:
+#   https://pytorch.org/get-started/locally/
+
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+pillow>=10.0.0
+matplotlib>=3.7.0
+scikit-learn>=1.3.0
